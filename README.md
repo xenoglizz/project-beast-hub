@@ -27,6 +27,13 @@ The public loader is available in `free-loader.lua`.
 
 Project Beast Premium is available for a one-time $10 purchase and includes additional Project Beast utilities and releases.
 
+## Project status and workflow
+
+- Current project handoff/status: `docs/PROJECT_BEAST_STATE.md`
+- Development/release workflow: `docs/WORKFLOW.md`
+
+This repository is public. Readable Premium source, buyer license keys, Cloudflare secrets, and private account/payment data are intentionally kept out of this repository.
+
 ## Support
 
 For access issues, bug reports, purchases, or support, use the official Project Beast Discord.
